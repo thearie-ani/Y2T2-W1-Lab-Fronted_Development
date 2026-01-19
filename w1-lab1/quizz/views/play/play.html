@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play</title><link rel="stylesheet" href="../../css/playstyle.css">
+    <link rel="stylesheet" href="../../css/indexstyle.css">
+</head>
+<body>
+   <header>
+        <div class="logo">
+            <img class="logoIm" src="../../img/logo.webp">
+            <h2>Quiz App</h2>
+        </div>
+        <nav>
+            <a href="../edit/edit.html">Edit quiz</a>
+            <a href="../play/play.html">Play quiz</a>
+        </nav>
+    </header> 
+    <main>
+        <div id="start" style="display: none">Start Quiz!</div>
+
+        <div id="quiz">
+            <div id="question">QQQQQQQQ</div>
+            <div id="choices">
+                <div class="choice" id="A" onclick="onPlayerSubmit('A')">AAAA</div>
+                <div class="choice" id="B" onclick="onPlayerSubmit('B')">BBBB</div>
+                <div class="choice" id="C" onclick="onPlayerSubmit('C')">CCCC</div>
+                <div class="choice" id="D" onclick="onPlayerSubmit('D')">DD</div>
+            </div>
+            <div id="progressContainer">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+
+        <div id="score" style="display: none"></div>
+
+    </main>   
+</body>
+<script src="play.js"></script>
+</html>

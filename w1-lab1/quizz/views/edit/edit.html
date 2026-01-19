@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit</title>
+    <link rel="stylesheet" href="../../css/editstyle.css">
+    <link rel="stylesheet" href="../../css/indexstyle.css">
+</head>
+<body>
+   <header>
+        <div class="logo">
+            <img class="logoIm" src="../../img/logo.webp">
+            <h2>Quiz App</h2>
+        </div>
+        <nav>
+            <a href="../edit/edit.html">Edit quiz</a>
+            <a href="../play/play.html">Play quiz</a>
+        </nav>
+    </header> 
+    <main>
+        <button class="button" id="addQbtn">Add question</button>
+        <div class="container">
+            <ul id="questionList" class="question-List"></ul>
+        </div>
+        <div id="modal" class="modal hidden">
+            <div class="box">
+            <div class="title" id="modalTitle">Create new question</div>
+            <div class="modal-content">
+                <label>Title</label>
+                <input id="questionTitle" type="text" />
+
+                <label>Answers</label>
+                <input class="answer" id="A" placeholder="Answer A">
+                <input class="answer" id="B" placeholder="Answer B">
+                <input class="answer" id="C" placeholder="Answer C">
+                <input class="answer" id="D" placeholder="Answer D">
+
+                <div class="modal-actions">
+                    <button class="button" id="cancelBtn">Cancel</button>
+                    <button class="button" id="saveBtn">Save</button>
+                </div>
+            </div>
+            </div>
+        </div>
+    </main>   
+</body>
+<script src="edit.js"></script> 
+</html>

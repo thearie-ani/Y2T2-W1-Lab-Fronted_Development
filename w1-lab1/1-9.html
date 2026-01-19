@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab9</title>
+</head>
+<body>
+    <div id="tasks-container"></div>
+</body>
+<script>
+    let tasks = [
+        { title: "Do Homework", isUrgent: true },
+        { title: "Wash dishes", isUrgent: false }
+    ];
+    const container = document.getElementById("tasks-container");
+
+    function renderTasks(){
+        container.innerHTML= "";
+        tasks.forEach(task => {
+            const taskVie = document.createElement("div");
+            taskVie.textContent = task.title;
+            if (task.isUrgent){
+                taskVie.style.color= "red";
+            }else{
+                taskVie.style.color= "black";
+            }
+            container.appendChild(taskVie);
+        });
+    }
+
+    renderTasks();
+</script>
+</html>

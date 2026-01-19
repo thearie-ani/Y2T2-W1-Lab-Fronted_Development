@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab6</title>
+</head>
+<body>
+    <div id="card">
+        <h3 id="user-name"></h3>
+        <p id="user-role"></p>
+    </div>
+    <button id="promote-btn">Promote to Admin</button>
+</body>
+<script>
+    let user = {
+        name: "Sok",
+        role: "Student"
+    };
+
+    const name = document.getElementById("user-name");
+    const role = document.getElementById("user-role");
+    name.textContent = user.name;
+    role.textContent = user.role;
+
+    function render(){
+        user.role= "Admin";
+        role.textContent= user.role;
+    }
+    const button = document.getElementById("promote-btn");
+    button.addEventListener ("click", render);
+
+</script>
+</html>
